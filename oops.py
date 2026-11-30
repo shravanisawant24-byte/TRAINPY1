@@ -14,3 +14,25 @@ print("Age:", p_age)
 
 p_dept = p1.dept
 print("Department:", p_dept)
+
+
+#create class name : circle
+#find area and circumference
+#using math pakage for taking value of pi instead of manual 3.14 
+import math
+class Circle:
+    def __init__(self,radius):
+        self.radius = radius
+    def calculate_area(self):    
+        area = math.pi * self.radius * self.radius      #using math.pi in place of 3.14
+        return area
+    def calculate_circumference(self):
+        circumference = 2 * math.pi * self.radius
+        return circumference 
+    
+r = int(input("Enter the radius for which you want to calculate area of circle:"))
+c = Circle(r)
+
+print("AREA OF CIRCLE IS:", round(c.calculate_area(),2) )   
+
+print("CIRCUMFERENCE OF CIRCLE IS:", round(c.calculate_circumference(),2))
