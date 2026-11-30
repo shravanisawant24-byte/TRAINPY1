@@ -53,5 +53,12 @@ class Course_info:
         print("Course_name:", self.course_name) 
         print("Duration is:", self.duration)
 
-obj = Course_info("AIML", "4 Years")    
-obj.show_info()
+obj_1 = Course_info("AIML", "4 Years")    
+obj_2 = Course_info("IT", "3 years")
+obj_3 = Course_info("COMPS", "5 years")
+
+
+obj_1.show_info()
+obj_2.show_info()
+obj_3.show_info()
+
