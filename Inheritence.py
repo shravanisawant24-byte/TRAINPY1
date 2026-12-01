@@ -79,4 +79,4 @@ class Employee(Company):
 emp = Employee()
 emp.info()
 emp.get_company_name()
-                
+                #done
